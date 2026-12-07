@@ -17,9 +17,9 @@ spec:
     - name: os-upgrade-script
       path: /host/run/system-upgrade/secrets/os-upgrade-script
   cordon: true
-  version: "3.4.4"
+  version: "3.4.5"
   prepare:
-    image: registry.suse.com/edge/3.4/kubectl:1.33.11
+    image: registry.suse.com/edge/3.4/kubectl:1.33.13
     command: ["/bin/sh", "-c"]
     args:
       - |
