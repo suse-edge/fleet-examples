@@ -3,7 +3,7 @@ defaultNamespace: kubevirt-system
 helm:
   releaseName: kubevirt
   chart: "oci://registry.suse.com/edge/charts/kubevirt"
-  version: "307.0.3+up0.8.0"
+  version: "307.0.4+up0.8.1"
   # kubevirt namespace is created by kubevirt as well, we need to take ownership of it, otherwise it fails
   takeOwnership: true
   # custom chart value overrides
