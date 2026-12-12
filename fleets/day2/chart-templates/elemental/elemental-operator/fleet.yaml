@@ -3,7 +3,7 @@ defaultNamespace: cattle-elemental-system
 helm:
   releaseName: elemental-operator
   chart: "oci://registry.suse.com/rancher/elemental-operator-chart"
-  version: "1.9.2"
+  version: "1.9.3"
   # custom chart value overrides
   values: {}
 
