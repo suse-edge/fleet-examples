@@ -1,8 +1,7 @@
 defaultNamespace: longhorn-system
 helm:
   releaseName: longhorn
-  chart: longhorn
-  repo: https://charts.rancher.io/
+  chart: "oci://registry.suse.com/rancher/catalog/longhorn"
 targetCustomizations:
 - name: local
   clusterSelector:

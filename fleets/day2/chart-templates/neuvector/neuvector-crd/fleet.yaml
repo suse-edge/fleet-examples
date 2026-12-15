@@ -2,8 +2,7 @@ defaultNamespace: neuvector-system
 
 helm:
   releaseName: "neuvector-crd"
-  chart: "neuvector-crd"
-  repo: "https://charts.rancher.io"
+  chart: "oci://registry.suse.com/rancher/catalog/neuvector-crd"
   version: "110.0.4+up2.11.4"
   # custom chart value overrides
   values: {}
