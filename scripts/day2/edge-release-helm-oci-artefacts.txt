@@ -1,6 +1,6 @@
 edge/charts/cdi:307.0.3+up0.8.0
 edge/charts/endpoint-copier-operator:307.0.1+up0.3.0
-edge/charts/kubevirt:307.0.3+up0.8.0
+edge/charts/kubevirt:307.0.4+up0.8.1
 edge/charts/kubevirt-dashboard-extension:307.0.5+up1.4.2
 edge/charts/metal3:307.0.31+up0.16.0
 edge/charts/metallb:307.0.3+up0.16.1

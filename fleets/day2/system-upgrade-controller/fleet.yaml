@@ -1,9 +1,8 @@
 defaultNamespace: cattle-system
 helm:
   releaseName: system-upgrade-controller
-  chart: "system-upgrade-controller"
+  chart: "oci://registry.suse.com/rancher/catalog/system-upgrade-controller"
   version: "110.0.0"
-  repo: "https://charts.rancher.io/"
   values:
     global:
       cattle:
