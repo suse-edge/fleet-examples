@@ -1,8 +1,7 @@
 defaultNamespace: longhorn-system
 helm:
   releaseName: longhorn-crd
-  chart: longhorn-crd
-  repo: https://charts.rancher.io/
+  chart: "oci://registry.suse.com/rancher/catalog/longhorn-crd"
 # https://fleet.rancher.io/bundle-diffs
 diff:
   comparePatches:
