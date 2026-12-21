@@ -2,8 +2,7 @@ defaultNamespace: longhorn-system
 
 helm:
   releaseName: "longhorn"
-  chart: "longhorn"
-  repo: "https://charts.rancher.io/"
+  chart: "oci://registry.suse.com/rancher/catalog/longhorn"
   version: "107.1.1+up1.9.2"
   takeOwnership: true
   # custom chart value overrides
